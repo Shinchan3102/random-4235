@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "Magadh Empire",
+    "tagline": "Ancient Kingdom of India",
+    "description": "Explore the rich history of the Magadh Empire, one of ancient India's most powerful kingdoms, home to great dynasties and the birthplace of Buddhism and Jainism.",
+    "ogImage": "/images/magadha-kingdom-bPnw8.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "contact@magadhempire.com",
+      "company": "Magadh Empire History",
       "address": ""
     },
     "legal": {
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
